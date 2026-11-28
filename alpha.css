@@ -1,0 +1,37 @@
+:root{--paper:#e9e3df;--iron:#89838a;--rouge:#a51e32;--mark:#f38393;--line:#4a363d;--sans:"Segoe UI",Arial,sans-serif;--head:"Arial Narrow","Franklin Gothic Medium",Impact,sans-serif;--mono:Consolas,monospace;color-scheme:dark}
+body{background:#110e10;color:var(--paper);font:1rem/1.55 var(--sans)}
+body::before{display:none}.layout{min-height:100svh;display:grid;grid-template-columns:clamp(15rem,21vw,21rem) minmax(0,1fr)}
+.rail{position:sticky;top:0;height:100svh;overflow:auto;padding:2rem 1.3rem;background:#100d0f;display:flex;flex-direction:column;gap:.7rem;border-right:1px solid var(--line)}
+.brand{border-top:5px solid var(--rouge);border-bottom:1px solid var(--line);padding:1rem 0;margin:0}
+.brand .title{display:block;font:800 clamp(1.5rem,2vw,2.3rem)/1 var(--head);letter-spacing:-.04em}
+.brand small,.eyebrow,#connection,.metric small,.operator-card small{font:600 .77rem/1.55 var(--mono);letter-spacing:.07em;color:#c4b9bd}
+.alpha-brand-logo{display:block;max-width:100%;max-height:5rem;object-fit:contain;margin-bottom:.75rem}.brand small{display:block;margin:.5rem 0 0}.rail nav{display:grid;gap:3px}.rail nav button{background:transparent;color:var(--paper);border:1px solid transparent;text-align:left;font-weight:500}
+.rail nav button[aria-current=page]{background:#381820;border-color:#82404e;border-left:4px solid var(--mark)}
+#main{padding:clamp(1.2rem,3.8vw,4rem);width:100%;min-width:0}
+#main h1,.login-wordmark,h2,h3{font-family:var(--head);line-height:1.1}
+#main h1{font-size:clamp(2.3rem,5.2vw,5.4rem);letter-spacing:-.045em;max-width:20ch;margin:.35rem 0 1.3rem}
+h2{font-size:clamp(1.45rem,2.6vw,2.2rem)}h3{font-size:1.25rem}
+button,input,select,textarea,summary{font:inherit}button,select,input:not([type=checkbox]),summary{min-height:44px}
+button{cursor:pointer}button:disabled{cursor:default}.section{margin:1.5rem 0;padding:1rem 0;border-top:1px solid var(--line)}
+:focus-visible{outline:3px solid #fca8b6;outline-offset:3px}input,select,textarea{max-width:100%}.admin-field{display:grid;gap:.35rem;margin:.65rem 0}.admin-field textarea{width:100%}
+#notice:empty{display:none}#notice:not(:empty){border-inline-start:3px solid var(--mark);padding-inline-start:1rem}
+#connection{margin-top:auto}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(9rem,100%),1fr));gap:.75rem}
+.metric{border:0;border-top:2px solid var(--accent,var(--rouge));padding:.85rem;background:#201a1d}.metric strong{font-variant-numeric:tabular-nums}.metric input{width:4.5rem}
+.operator-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr));gap:1rem}
+.operator-card{display:flow-root;background:#201a1d;padding:1.1rem;border:1px solid var(--line)}.operator-thumb{float:right;width:34%;height:9rem;object-fit:contain}
+.v31-workspace[data-operator=adriele]{--accent:#c69070}.v31-workspace[data-operator=cina]{--accent:#91abb0}.v31-workspace[data-operator=rebeca]{--accent:#9e93ba}.v31-workspace[data-operator=ellena]{--accent:#df6378}.v31-workspace[data-operator=zorya]{--accent:#9a9d84}
+body[data-mode=master] .rail{background:#170e12}body[data-mode=master] #main{border-top:5px solid var(--rouge)}
+.login-wordmark{display:none}body[data-mode=login] .layout{grid-template-columns:minmax(18rem,1fr) minmax(21rem,.82fr)}
+body[data-mode=login] .rail{position:relative;height:auto;min-height:100svh;justify-content:space-between;padding:clamp(2rem,5vw,5rem);isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#291018,#100d10 75%)}
+body[data-mode=login] .rail::before{content:"";position:absolute;width:85%;aspect-ratio:1;right:-37%;top:18%;border:1px solid #803042;border-radius:50%;box-shadow:0 0 0 2rem #541d291f,0 0 0 4.1rem #541d2940,0 0 0 4.2rem #81314655,0 0 0 8rem #55213920;z-index:-1}
+body[data-mode=login] .brand{max-width:18rem}body[data-mode=login] .login-wordmark{display:block;margin:auto 0;font-size:clamp(3rem,6.8vw,7rem);font-weight:900;line-height:.88;letter-spacing:-.055em;color:var(--paper)}.login-wordmark span{display:block;color:#dd6278}
+body[data-mode=login] #main{align-self:center;max-width:39rem}body[data-mode=login] #main h1{font-size:clamp(2rem,4vw,3.7rem)}
+.login.panel{min-height:0;display:grid;align-items:stretch;justify-items:stretch;align-content:start;gap:1rem;border:0;background:transparent;padding:0;margin:1.6rem 0}.login h2{margin:0 0 .2rem;font:600 1rem var(--sans)}.login label{display:grid;gap:.35rem}.login input{width:100%;min-height:3rem}.login .primary{margin-top:.35rem}
+.login .primary{background:#a51e32;color:#fff;border-color:#a51e32}
+.viewer-scroll{touch-action:none}.map-viewport{overflow:auto;max-height:72vh;border:1px solid var(--line)}.map-viewport .map-grid-v3{max-width:none;margin:0;min-height:16rem}
+html[data-scale=grande]{font-size:120%}html[data-motion=desligado] *,html[data-motion=reduzido] *{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(min-width:851px){body[data-mode=player] .v31-workspace{border-top:2px solid var(--accent,var(--rouge));padding-top:1rem}}
+@media(max-width:850px){.layout,body[data-mode=login] .layout{display:block}.rail,body[data-mode=login] .rail{position:relative;height:auto;min-height:0;padding:1rem;gap:.55rem;border-right:0;border-bottom:1px solid var(--line)}.rail nav{display:flex;flex-wrap:nowrap;overflow-x:auto}.rail nav button,.rail nav select{flex:none}.brand .title{font-size:1.45rem}.brand small{margin:.25rem 0 0}.rail .brand{padding:.6rem 0}#connection{margin:0}.login-wordmark{display:none!important}body[data-mode=login] #main{margin:0 auto}#main{padding:1.2rem}.operator-grid{grid-template-columns:1fr}.viewer-bar{flex-wrap:wrap}.admin-grid{grid-template-columns:minmax(0,1fr)}}
+
+.alpha-sigil{float:right;width:2.6rem;height:2.6rem;object-fit:contain;opacity:.8}.transfer-controls{display:flex;flex-wrap:wrap;align-items:end;gap:.5rem}.transfer-controls input{width:6rem}.base-value{font-variant-numeric:tabular-nums;padding-right:.75rem}

@@ -1,0 +1,35 @@
+/* Console de sessão e composição da ficha do arquivo PREVIA_CARMESIM. */
+#nav details { border:0; padding:0; margin:0 0 .55rem; background:none; }
+#nav summary { padding:.5rem .25rem; color:#c7a7b1; font:600 .66rem/1.3 system-ui,sans-serif; text-transform:uppercase; letter-spacing:.12em; cursor:pointer; }
+#nav details button { width:100%; margin:.12rem 0; text-align:left; }
+#nav details button[aria-current=page] { border-left:3px solid #e25c74; background:#43232b; }
+body[data-mode=login] .brand::before { content:''; width:100%; height:62px; display:block; background:url('../assets/brand--logo.webp') center left/contain no-repeat; }
+.mesa-head { margin:0 auto 12px; max-width:1100px; border-bottom:1px solid #68404c; padding:14px 0; }
+.mesa-head h2 { font:clamp(2rem,4vw,3.6rem)/1.04 Georgia,serif; letter-spacing:-.035em; margin:.25rem 0 .5rem; color:#fff1f3; }
+.mesa-head p { margin:.25rem 0; color:#d2b5bd; }
+.v31-workspace:has(.mesa-head)>.module-art { max-height:64px; object-fit:cover; object-position:center; margin-bottom:4px; }
+.v31-workspace:has(.mesa-head)>.tabs { max-width:1100px; margin:0 auto 22px; }
+#main:has(.mesa-head) > #title { font:600 .8rem/1.4 system-ui,sans-serif; letter-spacing:.09em; text-transform:uppercase; color:#d8b7c1; }
+.mesa-sheet { grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); gap:clamp(28px,4vw,60px); }
+.mesa-sheet>div { min-width:0; }
+.mesa-sheet .portrait { height:clamp(280px,36vw,440px); }
+.mesa-sheet .portrait figure { position:relative; width:100%; height:100%; max-height:none; margin:0; border:0; padding:0; background:none; }
+.mesa-sheet .portrait figure>img { height:100%; width:100%; max-height:100%; object-fit:contain; }
+.mesa-sheet .v31-portrait-controls { position:absolute; bottom:8px; right:0; display:flex; gap:4px; }
+.mesa-sheet .v31-portrait-controls button { padding:4px 8px; min-height:32px; background:#1a1017ee; font:11px system-ui; }
+.mesa-sheet .sectionhead h2 { margin:0; font:1.45rem Georgia,serif; }
+.mesa-sheet .sectionhead { margin:1.4rem 0 .7rem; border-bottom:1px solid #5a3341; padding-bottom:.4rem; }
+.mesa-sheet .sheet-right>.sectionhead:first-child { margin-top:0; }
+.mesa-sheet .meterrow progress,.mesa-fold progress { appearance:none; flex:1; min-width:0; height:11px; border:0; background:#39262e; color:var(--res-color); }
+.res { --res-color:#b0475b; }.res.pe { --res-color:#c99143; }.res.san { --res-color:#7e79bb; }
+.res progress::-webkit-progress-bar { background:#34242b; }.res progress::-webkit-progress-value { background:var(--res-color); }.res progress::-moz-progress-bar { background:var(--res-color); }
+.res-head b { font:1.2rem Georgia,serif; color:#f6e7ed; }
+.mesa-sheet .attr { text-align:center; }.mesa-sheet .skill { border-bottom:1px solid #38252f; }
+.mesa-sheet .defenses strong { font-size:clamp(.9rem,1.4vw,1.4rem); }.mesa-sheet .defenses { gap:.4rem; }
+.mesa-sheet .hint { color:#ba9ea8; font-size:.8rem; }.mesa-sheet .needs+.hint { text-align:center; }
+.mesa-fold { max-width:1100px; margin:1rem auto; padding:1rem; border:1px solid #51333e; border-radius:4px; background:#1c151a; }
+.mesa-fold summary { cursor:pointer; }.mesa-fold details { margin:.6rem 0; }
+.mesa-fold fieldset { margin:1rem 0; border:1px solid #543843; padding:.8rem; display:grid; gap:.45rem; grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr)); }
+.mesa-edit-skill { grid-column:1/-1; display:grid; gap:.4rem; grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr)); padding:.65rem 0; border-bottom:1px solid #49313c; }
+.mesa-consume { background:#21161c; color:#f6e9ed; border:1px solid #975168; border-radius:6px; max-width:90vw; padding:1.5rem; }.mesa-consume::backdrop { background:#09070bd9; }.mesa-consume button { margin:.3rem; }
+@media(max-width:720px){.mesa-sheet { grid-template-columns:minmax(0,1fr); gap:22px; }.mesa-sheet .portrait { height:330px; }#nav { display:flex; flex-wrap:wrap; gap:.3rem 1rem; }#nav details[open]{flex-basis:100%;}#nav details button{width:auto;} .tabs button{padding:.65rem .7rem;}}
